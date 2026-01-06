@@ -1,0 +1,314 @@
+/* 1. CSS VARIABLES & SETUP */
+:root {
+    --bg-primary: #ffffff;
+    --bg-secondary: #f0f2f5;
+    --bg-sidebar: #f8fafc;
+    --text-primary: #1e293b;
+    --text-secondary: #475569;
+    --text-accent: #334155;
+    --border-color: #e2e8f0;
+    --brand-primary: #4f46e5;
+    --brand-secondary: #3730a3;
+    --shadow-color: rgba(0, 0, 0, 0.05);
+    --code-bg: #1e293b;
+    --code-text: #e2e8f0;
+}
+
+.dark-theme {
+    --bg-primary: #0f172a;
+    --bg-secondary: #1e293b;
+    --bg-sidebar: #192132;
+    --text-primary: #e2e8f0;
+    --text-secondary: #94a3b8;
+    --text-accent: #cbd5e1;
+    --border-color: #334155;
+    --brand-primary: #6366f1;
+    --brand-secondary: #a5b4fc;
+    --shadow-color: rgba(0, 0, 0, 0.2);
+    --code-bg: #283449;
+    --code-text: #e2e8f0;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--bg-secondary);
+    color: var(--text-primary);
+    transition: background-color 0.3s, color 0.3s;
+}
+
+/* 2. APP LAYOUT */
+.app-container {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-rows: auto 1fr auto;
+    grid-template-areas:
+        "header"
+        "main"
+        "footer";
+    height: 100vh;
+}
+
+.app-header {
+    grid-area: header;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 24px;
+    height: 60px;
+    background-color: var(--bg-primary);
+    border-bottom: 1px solid var(--border-color);
+    box-shadow: 0 1px 3px var(--shadow-color);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.sidebar {
+    grid-area: sidebar;
+    background-color: var(--bg-sidebar);
+    border-right: 1px solid var(--border-color);
+    padding: 24px;
+    overflow-y: auto;
+    position: fixed;
+    top: 60px;
+    left: 0;
+    height: calc(100vh - 60px);
+    width: 280px;
+    transform: translateX(-100%);
+    transition: transform 0.3s ease-in-out;
+    z-index: 999;
+}
+
+.sidebar.is-open {
+    transform: translateX(0);
+}
+
+.main-content {
+    grid-area: main;
+    padding: 32px;
+    overflow-y: auto;
+    background-color: var(--bg-primary);
+}
+
+.app-footer {
+    grid-area: footer;
+    text-align: center;
+    padding: 16px;
+    font-size: 14px;
+    color: var(--text-secondary);
+    border-top: 1px solid var(--border-color);
+    background-color: var(--bg-primary);
+}
+
+/* 3. HEADER & CONTROLS */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 700;
+    font-size: 18px;
+    color: var(--text-primary);
+}
+.logo svg { color: var(--brand-primary); }
+
+.header-controls {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.theme-toggle-btn, .menu-toggle-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: var(--text-secondary);
+    transition: color 0.2s;
+    padding: 4px;
+}
+.theme-toggle-btn:hover, .menu-toggle-btn:hover { color: var(--text-primary); }
+.dark-theme .sun, .moon { display: none; }
+.dark-theme .moon { display: block; }
+.sun { display: block; }
+.menu-toggle-btn { display: block; }
+
+/* 4. SIDEBAR NAVIGATION */
+#table-of-contents ul {
+    list-style: none;
+}
+#table-of-contents li {
+    margin-bottom: 4px;
+}
+#table-of-contents a {
+    display: block;
+    text-decoration: none;
+    color: var(--text-secondary);
+    font-size: 15px;
+    padding: 8px 12px;
+    border-radius: 6px;
+    transition: background-color 0.2s, color 0.2s;
+}
+#table-of-contents a:hover {
+    background-color: var(--bg-secondary);
+    color: var(--text-primary);
+}
+#table-of-contents a.active {
+    background-color: var(--brand-primary);
+    color: white;
+    font-weight: 600;
+}
+#table-of-contents .sub-chapter {
+    padding-left: 20px;
+    font-size: 14px;
+}
+#table-of-contents .sub-chapter a { color: var(--text-secondary); }
+#table-of-contents .sub-chapter a.active {
+    background-color: var(--brand-secondary);
+}
+
+/* 5. MAIN CONTENT & TYPOGRAPHY */
+#content-display { max-width: 800px; margin: 0 auto; }
+#content-display h1 {
+    font-size: 32px;
+    font-weight: 700;
+    color: var(--text-primary);
+    margin-bottom: 16px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid var(--border-color);
+}
+#content-display h2 {
+    font-size: 24px;
+    font-weight: 600;
+    margin: 40px 0 16px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--border-color);
+}
+#content-display h3 {
+    font-size: 20px;
+    font-weight: 600;
+    margin: 24px 0 12px;
+}
+#content-display p {
+    line-height: 1.7;
+    margin-bottom: 16px;
+}
+#content-display a {
+    color: var(--brand-primary);
+    text-decoration: none;
+}
+#content-display a:hover { text-decoration: underline; }
+#content-display ul, #content-display ol {
+    padding-left: 20px;
+    margin-bottom: 16px;
+}
+#content-display li { margin-bottom: 8px; }
+
+/* 6. CODE BLOCKS */
+pre {
+    background-color: var(--code-bg);
+    color: var(--code-text);
+    padding: 16px;
+    border-radius: 8px;
+    overflow-x: auto;
+    margin: 20px 0;
+    font-family: 'Source Code Pro', monospace;
+    font-size: 14px;
+}
+code {
+    font-family: 'Source Code Pro', monospace;
+    background-color: var(--bg-secondary);
+    padding: 2px 4px;
+    border-radius: 4px;
+    font-size: 0.9em;
+}
+pre > code {
+    background-color: transparent;
+    padding: 0;
+    font-size: inherit;
+}
+
+/* 7. PLACEHOLDER & LOADER */
+.placeholder {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 50vh;
+    color: var(--text-secondary);
+}
+.loader {
+    border: 4px solid var(--bg-secondary);
+    border-top: 4px solid var(--brand-primary);
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    animation: spin 1s linear infinite;
+    margin-bottom: 16px;
+}
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* 8. RESPONSIVE DESIGN */
+@media (min-width: 768px) {
+    .menu-toggle-btn {
+        display: none;
+    }
+    .app-container {
+        grid-template-columns: 280px 1fr;
+        grid-template-rows: auto 1fr;
+        grid-template-areas:
+            "header header"
+            "sidebar main"
+            "sidebar footer";
+    }
+    .sidebar {
+        position: sticky;
+        top: 60px;
+        transform: translateX(0);
+        height: calc(100vh - 60px);
+    }
+    .main-content {
+        grid-area: main;
+        padding: 40px;
+    }
+    .app-footer {
+        grid-column: 2 / 3;
+        grid-row: 3 / 4;
+    }
+}
+
+/* 9. SYNTAX HIGHLIGHTING */
+pre > code {
+    display: block;
+}
+.sh-tag { color: #e06c75; }
+.sh-attr-name { color: #d19a66; }
+.sh-attr-value { color: #98c379; }
+.sh-property { color: #d19a66; }
+.sh-value { color: #61afef; }
+.sh-value-special { color: #56b6c2; }
+.sh-comment { color: var(--text-secondary); font-style: italic; }
+.sh-keyword { color: #c678dd; }
+.sh-string { color: #98c379; }
+.sh-method { color: #61afef; }
+
+.dark-theme .sh-tag { color: #f07178; }
+.dark-theme .sh-attr-name { color: #e5c07b; }
+.dark-theme .sh-attr-value { color: #b5bd68; }
+.dark-theme .sh-property { color: #e5c07b; }
+.dark-theme .sh-value { color: #81a2be; }
+.dark-theme .sh-value-special { color: #8abeb7; }
+.dark-theme .sh-keyword { color: #c586c0; }
+.dark-theme .sh-string { color: #b5bd68; }
+.dark-theme .sh-method { color: #81a2be; }

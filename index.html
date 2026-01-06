@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Belajar Pemrograman Web - Kelompok 5</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Source+Code+Pro:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        .content-section { display: none; }
+        .content-section.active { display: block; }
+    </style>
+</head>
+<body>
+
+    <div class="app-container">
+        <header class="app-header">
+            <div class="logo">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M8 8L4 12L8 16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M16 8L20 12L16 16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M14 4L10 20" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                <span>Belajar Web</span>
+            </div>
+            <div class="header-controls">
+                <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle Dark Mode">
+                    <svg class="sun" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+                    <svg class="moon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+                </button>
+                <button id="menu-toggle" class="menu-toggle-btn">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3 12H21" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M3 6H21" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M3 18H21" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </button>
+            </div>
+        </header>
+
+        <aside class="sidebar" id="sidebar">
+            <nav id="table-of-contents">
+                <!-- Daftar isi akan dibuat oleh JavaScript -->
+            </nav>
+        </aside>
+
+        <main id="main-content" class="main-content">
+            <article id="content-display">
+                
+                <div class="content-section" data-title="CHAPTER 1: Pendahuluan" id="CHAPTER-1">
+                    <h1>CHAPTER 1: Pendahuluan Pemrograman Web</h1>
+                    <p>CHAPTER ini memperkenalkan konsep dasar pemrograman web, mulai dari definisi, cara kerja internet dan browser, hingga peran-peran utama dalam pengembangan web seperti front-end dan back-end. Tujuannya adalah memberikan fondasi yang kuat sebelum masuk ke teknis penulisan kode.</p>
+                    <h3>Contoh Kode: Struktur Dasar HTML</h3>
+                    <p>Semua halaman web dimulai dengan struktur dasar ini. Deklarasi `&lt;!DOCTYPE html&gt;` memberitahu browser bahwa ini adalah dokumen HTML5. Konten yang terlihat oleh pengguna berada di dalam tag `&lt;body&gt;`.</p>
+                    <pre><code class="language-html">&lt;!DOCTYPE html&gt;
+&lt;html lang="id"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;title&gt;Judul Halaman&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;h1&gt;Halo Dunia!&lt;/h1&gt;
+    &lt;p&gt;Ini adalah paragraf pertama saya.&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+</code></pre>
+                </div>
+
+                <div class="content-section" data-title="CHAPTER 2: Struktur HTML5" id="CHAPTER-2">
+                    <h1>CHAPTER 2: Struktur Dasar HTML5</h1>
+                    <p>CHAPTER ini berfokus pada blok bangunan dasar dari HTML, yaitu elemen, tag, dan atribut. Anda akan mempelajari cara menggunakan tag-tag fundamental seperti heading (h1-h6), paragraf, link, gambar, list, tabel, dan formulir untuk menyusun konten halaman web.</p>
+                    <h3>Contoh Kode: Penggunaan Tag Umum</h3>
+                    <p>Berikut adalah contoh yang menggabungkan beberapa elemen HTML umum untuk membuat sebuah profil sederhana.</p>
+                    <pre><code class="language-html">&lt;h1&gt;Profil Saya&lt;/h1&gt;
+&lt;p&gt;Perkenalkan, saya seorang web developer.&lt;/p&gt;
+&lt;img src="foto.jpg" alt="Foto profil saya" width="200"&gt;
+
+&lt;h2&gt;Minat:&lt;/h2&gt;
+&lt;ul&gt;
+    &lt;li&gt;Coding&lt;/li&gt;
+    &lt;li&gt;Desain&lt;/li&gt;
+    &lt;li&gt;Membaca&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;a href="kontak.html"&gt;Hubungi Saya&lt;/a&gt;
+</code></pre>
+                </div>
+
+                <div class="content-section" data-title="CHAPTER 3: Semantik HTML5" id="CHAPTER-3">
+                    <h1>CHAPTER 3: Struktur Semantik HTML5</h1>
+                    <p>HTML Semantik berarti menggunakan tag HTML sesuai dengan maknanya, bukan hanya tampilannya. CHAPTER ini menjelaskan pentingnya elemen seperti &lt;header&gt;, &lt;nav&gt;, &lt;main&gt;, &lt;article&gt;, &lt;section&gt;, dan &lt;footer&gt; untuk meningkatkan SEO dan aksesibilitas.</p>
+                    <h3>Contoh Kode: Layout Semantik</h3>
+                    <p>Struktur ini membantu mesin pencari dan screen reader memahami layout halaman Anda dengan lebih baik dibandingkan hanya menggunakan `&lt;div&gt;`.</p>
+                    <pre><code class="language-html">&lt;header&gt;
+    &lt;h1&gt;Judul Website&lt;/h1&gt;
+    &lt;nav&gt; ... &lt;/nav&gt;
+&lt;/header&gt;
+
+&lt;main&gt;
+    &lt;article&gt;
+        &lt;h2&gt;Judul Artikel&lt;/h2&gt;
+        &lt;p&gt;Isi artikel...&lt;/p&gt;
+    &lt;/article&gt;
+&lt;/main&gt;
+
+&lt;footer&gt;
+    &lt;p&gt;Hak Cipta &copy; 2026&lt;/p&gt;
+&lt;/footer&gt;
+</code></pre>
+                </div>
+                
+                <div class="content-section" data-title="CHAPTER 4: Pengenalan CSS3" id="CHAPTER-4">
+                    <h1>CHAPTER 4: Pengenalan CSS3</h1>
+                    <p>CSS (Cascading Style Sheets) digunakan untuk mendesain dan menata tampilan halaman web. CHAPTER ini membahas dasar-dasar CSS, termasuk cara kerjanya, sintaks (selektor, properti, nilai), dan tiga cara untuk menerapkannya: inline, internal, dan external.</p>
+                    <h3>Contoh Kode: Menghubungkan File CSS Eksternal</h3>
+                    <p>Cara terbaik untuk mengelola CSS adalah dengan file eksternal. Buat file `style.css` dan hubungkan di dalam `&lt;head&gt;` pada file HTML Anda.</p>
+                    <pre><code class="language-html">&lt;!-- Dalam file index.html --&gt;
+&lt;head&gt;
+    &lt;link rel="stylesheet" href="style.css"&gt;
+&lt;/head&gt;
+</code></pre>
+                    <pre><code class="language-css">/* Dalam file style.css */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+}
+
+h1 {
+    color: #333;
+}
+</code></pre>
+                </div>
+
+                <div class="content-section" data-title="CHAPTER 5: Layout Dasar CSS" id="CHAPTER-5">
+                    <h1>CHAPTER 5: Layout Dasar dengan CSS</h1>
+                    <p>CHAPTER ini adalah inti dari desain web, membahas konsep fundamental `Box Model` (margin, padding, border) yang mengatur ruang setiap elemen, serta properti `position` dan `display` untuk mengontrol posisi dan perilaku elemen dalam tata letak halaman.</p>
+                    <h3>Contoh Kode: Box Model</h3>
+                    <p>Setiap elemen HTML adalah sebuah kotak. Memahami cara mengatur ruang di dalam dan di luar kotak ini adalah kunci untuk membuat layout yang rapi.</p>
+                    <pre><code class="language-css">.my-box {
+    width: 300px;
+    padding: 20px; /* Ruang di dalam kotak */
+    border: 1px solid #ccc; /* Garis tepi */
+    margin: 15px; /* Ruang di luar kotak */
+    background-color: white;
+}
+</code></pre>
+                </div>
+
+                <div class="content-section" data-title="CHAPTER 6: CSS Flexbox & Grid" id="CHAPTER-6">
+                    <h1>CHAPTER 6: CSS Flexbox dan Grid</h1>
+                    <p>Flexbox dan Grid adalah dua modul layout modern yang merevolusi cara kita membuat tata letak yang kompleks dan responsif. Flexbox ideal untuk layout satu dimensi (baris atau kolom), sementara Grid sempurna untuk layout dua dimensi (baris dan kolom sekaligus).</p>
+                    <h3>Contoh Kode: Layout 3 Kolom dengan Flexbox</h3>
+                    <p>Dengan beberapa baris kode Flexbox, membuat layout kolom yang sejajar dan rapi menjadi sangat mudah.</p>
+                    <pre><code class="language-css">.container {
+    display: flex;
+    gap: 20px; /* Jarak antar kolom */
+}
+
+.column {
+    flex: 1; /* Membuat setiap kolom memiliki lebar yang sama */
+    background-color: #e9e9e9;
+    padding: 20px;
+}
+</code></pre>
+                </div>
+
+                <div class="content-section" data-title="CHAPTER 7: CSS Frameworks" id="CHAPTER-7">
+                    <h1>CHAPTER 7: CSS Frameworks Modern</h1>
+                    <p>CSS Framework seperti Bootstrap dan Tailwind CSS menyediakan kumpulan komponen dan class siap pakai untuk mempercepat pengembangan web. CHAPTER ini membandingkan pendekatan "UI Kit" (Bootstrap) dengan "Utility-First" (Tailwind).</p>
+                    <h3>Contoh Kode: Tombol dengan Tailwind CSS</h3>
+                    <p>Dengan Tailwind, Anda mendesain langsung di HTML menggunakan class-class yang tersedia, membuatnya sangat cepat dan fleksibel.</p>
+                    <pre><code class="language-html">&lt;!-- Tidak perlu menulis CSS terpisah --&gt;
+&lt;button class="bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded"&gt;
+  Tombol Saya
+&lt;/button&gt;
+</code></pre>
+                </div>
+
+                <div class="content-section" data-title="CHAPTER 8: Dasar JavaScript" id="CHAPTER-8">
+                    <h1>CHAPTER 8: Dasar JavaScript untuk Pemula</h1>
+                    <p>JavaScript adalah bahasa pemrograman yang membuat website menjadi interaktif. CHAPTER ini mencakup dasar-dasar penting seperti variabel, tipe data, operator, fungsi, dan struktur kontrol (if/else, looping).</p>
+                    <h3>Contoh Kode: Variabel dan Fungsi</h3>
+                    <p>Berikut cara mendeklarasikan variabel dan membuat fungsi sederhana untuk menyapa pengguna.</p>
+                    <pre><code class="language-javascript">// Mendeklarasikan variabel
+const nama = "Ali";
+let usia = 20;
+
+// Membuat fungsi
+function sapa(namaPengguna) {
+    return "Halo, " + namaPengguna + "!";
+}
+
+// Memanggil fungsi dan menyimpan hasilnya
+const pesanSapaan = sapa(nama); 
+console.log(pesanSapaan); // Output: "Halo, Ali!"
+</code></pre>
+                </div>
+
+                <div class="content-section" data-title="CHAPTER 9: Manipulasi DOM" id="CHAPTER-9">
+                    <h1>CHAPTER 9: Manipulasi DOM (Document Object Model)</h1>
+                    <p>Inti dari interaktivitas web adalah kemampuan JavaScript untuk memanipulasi DOM. Ini berarti mengubah konten HTML, atribut, dan style halaman secara dinamis setelah halaman dimuat.</p>
+                    <h3>Contoh Kode: Mengubah Teks dengan JavaScript</h3>
+                    <p>JavaScript dapat memilih elemen HTML berdasarkan ID-nya dan mengubah isinya.</p>
+                    <pre><code class="language-html">&lt;!-- HTML --&gt;
+&lt;h1 id="judul"&gt;Judul Awal&lt;/h1&gt;
+&lt;button id="tombolUbah"&gt;Ubah Judul&lt;/button&gt;
+</code></pre>
+                    <pre><code class="language-javascript">// JavaScript
+const judulHalaman = document.getElementById('judul');
+const tombol = document.getElementById('tombolUbah');
+
+tombol.addEventListener('click', () => {
+    judulHalaman.textContent = "Judul Telah Berubah!";
+});
+</code></pre>
+                </div>
+
+                <div class="content-section" data-title="CHAPTER 10: JavaScript Modern" id="CHAPTER-10">
+                    <h1>CHAPTER 10: JavaScript Modern (ES6+)</h1>
+                    <p>ES6 (ECMAScript 2015) dan versi setelahnya memperkenalkan banyak fitur yang membuat kode JavaScript lebih bersih, aman, dan kuat. CHAPTER ini membahas fitur kunci seperti `let`/`const`, arrow functions, template literals, dan destructuring.</p>
+                    <h3>Contoh Kode: Arrow Function dan Template Literals</h3>
+                    <p>Sintaks baru ini membuat kode lebih ringkas dan mudah dibaca.</p>
+                    <pre><code class="language-javascript">// Arrow function
+const tambah = (a, b) => a + b;
+
+const nama = "Budi";
+const umur = 25;
+
+// Template literals dengan backticks (`)
+const kalimat = `Nama saya ${nama} dan umur saya ${umur} tahun.`;
+
+console.log(kalimat); 
+// Output: Nama saya Budi dan umur saya 25 tahun.
+</code></pre>
+                </div>
+
+                <div class="content-section" data-title="CHAPTER 11: Proyek Website Statis" id="CHAPTER-11">
+                    <h1>CHAPTER 11: Membuat Website Statis Sederhana</h1>
+                    <p>CHAPTER ini adalah proyek integrasi pertama, menggabungkan semua yang telah dipelajari dari HTML dan CSS untuk membangun sebuah website statis yang terstruktur dengan baik, seperti halaman portofolio atau blog sederhana.</p>
+                    <h3>Struktur Proyek yang Disarankan</h3>
+                    <p>Mengorganisir file adalah langkah penting. Pisahkan file HTML, CSS, dan JavaScript ke dalam folder masing-masing.</p>
+                    <pre><code>/project-folder
+|-- index.html
+|-- /css
+|   |-- style.css
+|-- /js
+|   |-- script.js
+|-- /images
+    |-- foto.jpg
+</code></pre>
+                </div>
+
+                <div class="content-section" data-title="CHAPTER 12: Menambah Interaktivitas" id="CHAPTER-12">
+                    <h1>CHAPTER 12: Menambahkan Interaktivitas dengan JS</h1>
+                    <p>Setelah website statis jadi, CHAPTER ini menunjukkan cara menambahkan "nyawa" ke dalamnya dengan JavaScript. Topik yang dibahas meliputi validasi form, membuat tombol interaktif, dan galeri gambar sederhana.</p>
+                    <h3>Contoh Kode: Validasi Form Sederhana</h3>
+                    <p>Mencegah form dikirim jika input email tidak valid, dan memberikan umpan balik langsung kepada pengguna.</p>
+                    <pre><code class="language-javascript">const form = document.getElementById('kontakForm');
+const emailInput = document.getElementById('email');
+
+form.addEventListener('submit', (event) => {
+    // Cek jika format email tidak valid
+    if (!emailInput.value.includes('@')) {
+        // Hentikan pengiriman form
+        event.preventDefault(); 
+        alert("Silakan masukkan alamat email yang valid.");
+    }
+});
+</code></pre>
+                </div>
+
+                <div class="content-section" data-title="CHAPTER 13: Website Responsif" id="CHAPTER-13">
+                    <h1>CHAPTER 13: Membangun Website Responsif</h1>
+                    <p>Website responsif adalah website yang tampilannya dapat beradaptasi dengan baik di berbagai ukuran layar. CHAPTER ini membahas konsep inti RWD (Responsive Web Design) seperti `viewport meta tag`, `media queries`, dan strategi `mobile-first`.</p>
+                    <h3>Contoh Kode: Media Query</h3>
+                    <p>Kode CSS ini mengubah warna latar belakang menjadi biru muda hanya pada layar dengan lebar 600px atau kurang.</p>
+                    <pre><code class="language-css">/* Gaya default untuk desktop */
+body {
+  background-color: white;
+}
+
+/* Terapkan gaya ini untuk layar mobile */
+@media (max-width: 600px) {
+  body {
+    background-color: lightblue;
+  }
+}
+</code></pre>
+                </div>
+
+                <div class="placeholder active">
+                    <h1>Selamat Datang!</h1>
+                    <p>Pilih materi dari menu di samping untuk memulai.</p>
+                </div>
+
+            </article>
+        </main>
+
+        <footer class="app-footer">
+            <p>Dibuat oleh Kelompok 5 - Universitas Pamulang &copy; 2026</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
