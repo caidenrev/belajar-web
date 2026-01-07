@@ -1,0 +1,120 @@
+<!--
+  Nama      : Ali Fatih Syubair, Eka Revandi, Riyan Hadi Permana
+  Kelas     : 05TPLP017
+  Nama File : chapter1.html
+  Fungsi    : Halaman materi Chapter 1 - Pendahuluan Pemrograman Web
+  Tanggal   : 07 Januari 2026
+-->
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chapter 1 - Pendahuluan Web</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Source+Code+Pro&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="app-layout">
+        <aside class="sidebar" id="sidebar">
+            <!-- Populated by JS -->
+        </aside>
+        <main class="main-content">
+            <div class="content-container">
+                <article class="chapter-content">
+                    <h1>CHAPTER 1: Pendahuluan Pemrograman Web</h1>
+
+                    <section>
+                        <h2>1.1 Apa itu Pemrograman Web?</h2>
+                        <p>Pemrograman web merupakan disiplin ilmu dalam rekayasa perangkat lunak yang berfokus pada
+                            penciptaan, pengembangan, dan pemeliharaan aplikasi atau situs web. Berjalan di atas
+                            protokol HTTP, pemrograman web melibatkan tiga pilar teknologi utama: <strong>HTML</strong>
+                            (struktur), <strong>CSS</strong> (visual), dan <strong>JavaScript</strong>
+                            (logika/interaksi).</p>
+                    </section>
+
+                    <section>
+                        <h3>1.1.1 Definisi World Wide Web (WWW)</h3>
+                        <p>WWW atau Web adalah ruang informasi global di mana dokumen diidentifikasi oleh URL, terhubung
+                            melalui tautan hiperteks, dan diakses via internet. Diciptakan oleh Tim Berners-Lee pada
+                            1989, WWW kini menjadi ekosistem aplikasi dinamis yang didukung oleh HTML, HTTP, dan URL.
+                        </p>
+                    </section>
+
+                    <section>
+                        <h3>1.1.2 Cara Kerja Internet dan Browser</h3>
+                        <p>Proses dimulai saat pengguna memasukkan URL. Browser (client) mengirim permintaan ke server
+                            melalui protokol TCP/IP. Server merespons dengan mengirimkan data (HTML, CSS, JS) yang
+                            kemudian di-render oleh browser menjadi tampilan visual yang kita lihat.</p>
+                        <div class="note-box">
+                            <strong>Konsep Kunci:</strong> Browser mem-parsing HTML menjadi DOM (Document Object Model)
+                            dan CSS menjadi CSSOM untuk membentuk "Render Tree".
+                        </div>
+                    </section>
+
+                    <section>
+                        <h2>1.2 Peran Front-End dan Back-End</h2>
+                        <div class="grid-2-col">
+                            <div class="card">
+                                <h3>Front-End (Client-Side)</h3>
+                                <p>Fokus pada apa yang dilihat pengguna. Meliputi desain antarmuka (UI) dan pengalaman
+                                    pengguna (UX). Teknologi utama: HTML, CSS, JavaScript framework modern (React, Vue,
+                                    dll).</p>
+                            </div>
+                            <div class="card">
+                                <h3>Back-End (Server-Side)</h3>
+                                <p>Fokus pada logika server, database, dan API. Menangani pemrosesan data, autentikasi,
+                                    dan keamanan sistem. Bertanggung jawab atas stabilitas aplikasi.</p>
+                            </div>
+                        </div>
+                    </section>
+
+                    <section>
+                        <h2>1.3 Alur Kerja Pembuatan Website</h2>
+                        <ol class="workflow-list">
+                            <li><strong>Perencanaan:</strong> Analisis kebutuhan, target audiens, dan fitur.</li>
+                            <li><strong>Desain (Wireframing):</strong> Membuat kerangka visual UI/UX sebelum coding.
+                            </li>
+                            <li><strong>Coding:</strong> Implementasi struktur (HTML), gaya (CSS), dan logika (JS).</li>
+                            <li><strong>Testing & Deployment:</strong> Uji kompatibilitas dan peluncuran ke server
+                                hosting.</li>
+                        </ol>
+                    </section>
+
+                    <section>
+                        <h2>1.4 Tools yang Diperlukan</h2>
+                        <ul>
+                            <li><strong>VS Code:</strong> Code editor standar industri dengan fitur ekstensi yang kaya.
+                            </li>
+                            <li><strong>Web Browser:</strong> (Chrome/Firefox/Edge) untuk testing dan debugging via
+                                DevTools.</li>
+                            <li><strong>Git:</strong> Sistem kontrol versi untuk manajemen kode dan kolaborasi tim.</li>
+                        </ul>
+                    </section>
+
+                    <section>
+                        <h2>1.5 Dasar HTML</h2>
+                        <p>HTML (HyperText Markup Language) adalah bahasa markah standar untuk membangun struktur web.
+                            Menggunakan sistem tag (seperti <code>&lt;p&gt;</code>, <code>&lt;h1&gt;</code>), HTML
+                            memberikan instruksi kepada browser bagaimana konten harus ditampilkan.</p>
+                        <pre><code class="language-html">&lt;!-- Contoh Struktur HTML Sederhana --&gt;
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+  &lt;body&gt;
+    &lt;h1&gt;Halo Dunia!&lt;/h1&gt;
+    &lt;p&gt;Ini adalah paragraf pertama saya.&lt;/p&gt;
+  &lt;/body&gt;
+&lt;/html&gt;</code></pre>
+                    </section>
+                </article>
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>

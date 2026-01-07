@@ -1,0 +1,82 @@
+<!--
+  Nama      : Ali Fatih Syubair, Eka Revandi, Riyan Hadi Permana
+  Kelas     : 05TPLP017
+  Nama File : chapter3.html
+  Fungsi    : Halaman materi Chapter 3 - Struktur Semantik HTML5
+  Tanggal   : 07 Januari 2026
+-->
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chapter 3 - Struktur Semantik HTML5</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Source+Code+Pro&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="app-layout">
+        <aside class="sidebar" id="sidebar">
+            <!-- Populated by JS -->
+        </aside>
+        <main class="main-content">
+            <div class="content-container">
+                <article class="chapter-content">
+                    <h1>CHAPTER III: Struktur Semantik HTML5</h1>
+                    <p>Penggunaan elemen semantik dalam HTML5 merupakan lompatan besar dalam cara pengembang web
+                        mendefinisikan struktur informasi. Elemen-elemen ini memberikan konteks yang lebih jelas baik
+                        bagi peramban, pengembang, maupun mesin pencari mengenai peran fungsional dari setiap bagian
+                        dokumen.</p>
+
+                    <h2>3.1 Elemen header, nav, article, section, footer</h2>
+                    <p>Setiap elemen semantik memiliki tujuan spesifik:</p>
+                    <div class="grid-2-col">
+                        <div class="card">
+                            <h3>&lt;header&gt;</h3>
+                            <p>Wadah untuk konten pengantar atau navigasi utama.</p>
+                        </div>
+                        <div class="card">
+                            <h3>&lt;nav&gt;</h3>
+                            <p>Khusus untuk blok navigasi utama situs.</p>
+                        </div>
+                        <div class="card">
+                            <h3>&lt;article&gt;</h3>
+                            <p>Konten mandiri yang dapat berdiri sendiri (misal: posting blog).</p>
+                        </div>
+                        <div class="card">
+                            <h3>&lt;section&gt;</h3>
+                            <p>Pengelompokan konten berdasarkan tema tertentu.</p>
+                        </div>
+                    </div>
+
+                    <h2>3.2 Manfaat untuk SEO dan Aksesibilitas</h2>
+                    <p>Dari perspektif SEO, elemen semantik memberikan sinyal jelas kepada mesin pencari mengenai
+                        hierarki konten. Untuk aksesibilitas (A11Y), elemen ini berfungsi sebagai "peta navigasi" bagi
+                        screen reader.</p>
+
+                    <h3>3.3 Latihan: Struktur Artikel Berita</h3>
+                    <p>Implementasi kode untuk struktur artikel berita modern:</p>
+                    <pre><code class="language-html">&lt;article&gt;
+    &lt;header&gt;
+        &lt;h1&gt;Judul Berita Utama&lt;/h1&gt;
+        &lt;p&gt;Dipublikasikan pada &lt;time datetime="2025-02-15"&gt;15 Feb 2025&lt;/time&gt;&lt;/p&gt;
+    &lt;/header&gt;
+    &lt;section&gt;
+        &lt;p&gt;Konten berita utama...&lt;/p&gt;
+    &lt;/section&gt;
+    &lt;footer&gt;
+        &lt;p&gt;Tag: Berita, Teknologi&lt;/p&gt;
+    &lt;/footer&gt;
+&lt;/article&gt;</code></pre>
+                </article>
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>

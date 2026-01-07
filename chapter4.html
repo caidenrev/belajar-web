@@ -1,0 +1,73 @@
+<!--
+  Nama      : Ali Fatih Syubair, Eka Revandi, Riyan Hadi Permana
+  Kelas     : 05TPLP017
+  Nama File : chapter4.html
+  Fungsi    : Halaman materi Chapter 4 - Pengenalan CSS3
+  Tanggal   : 07 Januari 2026
+-->
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chapter 4 - Pengenalan CSS3</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Source+Code+Pro&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="app-layout">
+        <aside class="sidebar" id="sidebar">
+            <!-- Populated by JS -->
+        </aside>
+        <main class="main-content">
+            <div class="content-container">
+                <article class="chapter-content">
+                    <h1>CHAPTER IV: Pengenalan CSS3</h1>
+                    <p>Cascading Style Sheets Level 3 (CSS3) adalah standar gaya desain web yang membawa revolusi besar.
+                        Ia memungkinkan pemisahan jelas antara struktur (HTML) dan desain visual (CSS).</p>
+
+                    <h2>4.1 Inline, Internal, dan External CSS</h2>
+                    <p>Terdapat tiga metode penerapan CSS:</p>
+                    <ol>
+                        <li><strong>Inline CSS:</strong> Langsung pada elemen (kurang disarankan).</li>
+                        <li><strong>Internal CSS:</strong> Di dalam tag <code>&lt;style&gt;</code> di head.</li>
+                        <li><strong>External CSS:</strong> File .css terpisah (Standar Industri).</li>
+                    </ol>
+
+                    <h2>4.2 Selektor, Properti, dan Nilai</h2>
+                    <p>Arsitektur dasar CSS dibangun di atas tiga pilar:</p>
+                    <ul>
+                        <li><strong>Selektor:</strong> Menargetkan elemen (Tag, Class, ID).</li>
+                        <li><strong>Properti:</strong> Aspek yang ingin diubah (misal: <code>color</code>).</li>
+                        <li><strong>Nilai:</strong> Pengaturan spesifik (misal: <code>blue</code>).</li>
+                    </ul>
+
+                    <h3>Contoh Syntax CSS</h3>
+                    <pre><code class="language-css">/* Selektor Class */
+.button-primary {
+    background-color: #007bff; /* Properti: Nilai */
+    color: white;
+    padding: 10px 20px;
+}
+
+/* Pseudo-class Hover */
+.button-primary:hover {
+    background-color: #0056b3;
+}</code></pre>
+
+                    <h2>4.3 Warna dan Tipografi</h2>
+                    <p>CSS modern mendukung sistem warna Hex, RGB, dan HSL, serta transparansi (Alpha channel). Untuk
+                        tipografi, penggunaan Google Fonts dan <code>@font-face</code> memberikan fleksibilitas desain
+                        yang luar biasa.</p>
+                </article>
+            </div>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
